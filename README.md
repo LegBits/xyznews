@@ -2,11 +2,15 @@
 
 XYZ News is a beginner React project originally built for a university web design course. Search English-language news by keyword, see up to 15 matches, and open an article summary.
 
-## Run it locally
+## Fork and run
 
-Install Node.js 22.12+ or Node.js 24 LTS, then run these commands from the project folder.
+1. [Fork XYZ News](https://github.com/LegBits/xyznews/fork) into your GitHub account. Keep the repository name `xyznews` to use the commands below.
+2. Install Git and Node.js 22.12+ or Node.js 24 LTS.
+3. Replace `YOUR-GITHUB-USERNAME` with your GitHub username, then run these commands in your terminal.
 
 ```sh
+git clone https://github.com/YOUR-GITHUB-USERNAME/xyznews.git
+cd xyznews
 npm ci
 npm start
 ```
